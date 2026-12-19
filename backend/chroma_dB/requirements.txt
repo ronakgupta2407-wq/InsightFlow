@@ -1,0 +1,6 @@
+sentence-transformers
+chromadb
+snowflake-connector-python
+python-dotenv
+fastapi
+uvicorn
