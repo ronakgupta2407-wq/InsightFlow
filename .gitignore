@@ -1,0 +1,7 @@
+keys/
+chroma_db/
+venv/
+__pycache__/
+*.pyc
+.env
+InsightFlow-repo/
